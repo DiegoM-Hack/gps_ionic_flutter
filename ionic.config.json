@@ -1,0 +1,7 @@
+{
+  "name": "gps_ionic_codex",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
